@@ -1,5 +1,11 @@
-# 💫 About Me:
-im a data science student<br>i was a freelancer for over 2 years<br>my core knowledge is in agentic ai, Fast Api, Analytics, Predictive models <br>gen ai, rag, claude code and in vibe coding <br>
+# 💫 About Me:<br>
+Data Science student and freelance developer with 2+ years of professional experience delivering AI and data-driven solutions. Core competencies include:
+<br>
+Agentic AI and Generative AI systems<br>
+Retrieval-Augmented Generation (RAG) pipelines<br>
+FastAPI backend development<br>
+Predictive modeling and data analytics<br>
+AI-assisted development workflows (Claude Code, vibe coding)<br>
 
 
 ## 🌐 Socials:
